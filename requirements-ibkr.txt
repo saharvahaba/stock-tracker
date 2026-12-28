@@ -1,0 +1,2 @@
+# Interactive Brokers connection (optional) — installed by: npm run setup:ibkr
+ib_async>=2,<3

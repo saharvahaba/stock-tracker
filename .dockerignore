@@ -1,0 +1,14 @@
+node_modules
+web/node_modules
+web/dist
+server/.env
+server/data.sqlite*
+bot-logo*.png
+.git
+
+server/.bridge-token
+.venv
+test
+.github
+docs
+private

@@ -1,0 +1,9 @@
+server/.env
+server/data.sqlite*
+node_modules/
+web/node_modules/
+web/dist/
+server/.bridge-token
+.venv/
+__pycache__/
+private/
